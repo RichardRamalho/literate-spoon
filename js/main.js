@@ -66,7 +66,7 @@ if (contactLink) {
 
 // ---------------- Abrir WhatsApp ----------------
 function whatsAppOpen() {
-  const number = "+5511994680346";
+  const number = "+5511957091694";
   window.open(
     `https://api.whatsapp.com/send/?phone=${number}&text&type=phone_number&app_absent=0`,
     "_blank"
